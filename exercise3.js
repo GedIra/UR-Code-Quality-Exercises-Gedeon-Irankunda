@@ -1,7 +1,2 @@
-function reverseString(str) {
-  let reversed = "";
-  for (let i = str.length - 1; i >= 0; i--) {
-    reversed += str.at(i);
-  }
-  return reversed;
-}
+const reverseString = str => 
+  [...str].reduceRight((rev, c) => `${rev}${c}`, '')
