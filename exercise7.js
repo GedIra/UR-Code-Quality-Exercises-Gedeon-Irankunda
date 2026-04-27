@@ -1,3 +1,2 @@
-function mult(x,y){
-  return x*y;
-}
+const product = (x=1, y=1) =>
+  x*y
